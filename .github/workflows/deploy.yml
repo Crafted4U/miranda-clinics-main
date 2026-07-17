@@ -33,4 +33,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/${{ github.repository_owner }}/miranda-clinics:latest
+          tags: ghcr.io/crafted4u/miranda-clinics-main:latest
