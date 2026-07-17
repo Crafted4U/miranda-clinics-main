@@ -33,4 +33,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/crafted4u/miranda-clinics-main:latest
+          tags: ghcr.io/crafted4u/miranda-clinics-website:latest
